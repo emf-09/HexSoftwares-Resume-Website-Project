@@ -1,0 +1,179 @@
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Poppins;
+}
+
+body{
+background:#f4f4f4;
+line-height:1.6;
+}
+
+/* Navbar */
+
+.navbar{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:20px 80px;
+background:#222;
+color:white;
+}
+
+.logo{
+color:#ff7b00;
+}
+
+.nav-links{
+display:flex;
+list-style:none;
+}
+
+.nav-links li{
+margin-left:30px;
+}
+
+.nav-links a{
+text-decoration:none;
+color:white;
+}
+
+.nav-links a:hover{
+color:#ff7b00;
+}
+
+/* Hero */
+
+.hero{
+height:90vh;
+
+background:
+linear-gradient(rgba(0,0,0,0.5),rgba(0,0,0,0.5)),
+url("https://images.unsplash.com/photo-1548199973-03cce0bbc87b");
+
+background-size:cover;
+background-position:center;
+
+display:flex;
+justify-content:center;
+align-items:center;
+text-align:center;
+color:white;
+}
+
+.hero h1{
+font-size:50px;
+}
+
+.hero button{
+margin-top:20px;
+padding:12px 30px;
+background:#ff7b00;
+border:none;
+color:white;
+cursor:pointer;
+}
+
+/* Sections */
+
+.section{
+padding:80px;
+text-align:center;
+}
+
+/* Programs */
+
+.program-container{
+display:flex;
+justify-content:center;
+gap:30px;
+margin-top:40px;
+flex-wrap:wrap;
+}
+
+body{
+background:#fff7f0;
+line-height:1.6;
+font-family:Poppins;
+}
+
+/* Animals */
+
+.animals{
+display:flex;
+justify-content:center;
+gap:30px;
+flex-wrap:wrap;
+margin-top:40px;
+}
+
+.animal{
+background:white;
+padding:20px;
+border-radius:10px;
+width:250px;
+box-shadow:0 0 10px rgba(0,0,0,0.1);
+}
+
+.animal img{
+width:100%;
+border-radius:10px;
+}
+
+.animal button{
+margin-top:10px;
+padding:10px;
+background:#ff7b00;
+border:none;
+color:white;
+cursor:pointer;
+}
+
+/* Donation */
+
+.donation-buttons{
+margin-top:20px;
+}
+
+.donation-buttons button{
+margin:10px;
+padding:12px 25px;
+background:#ff7b00;
+border:none;
+color:white;
+cursor:pointer;
+}
+
+/* Contact */
+
+form{
+display:flex;
+flex-direction:column;
+width:350px;
+margin:auto;
+gap:10px;
+}
+
+input,textarea{
+padding:10px;
+border-radius:5px;
+border:1px solid #ccc;
+}
+
+button{
+padding:10px;
+background:#ff7b00;
+border:none;
+color:white;
+}
+
+/* Footer */
+
+footer{
+background:#222;
+color:white;
+text-align:center;
+padding:20px;
+margin-top:40px;
+}
